@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="168.23513266590916" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="168.23513266590916" y="0" width="122.86605579952708" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="291.1011884654362" y="0" width="117.94556168043485" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="409.04675014587104" y="0" width="36.00068943279182" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="445.0474395786629" y="0" width="11.729908177993428" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="456.7773477566563" y="0" width="2.310277001504775" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="459.08762475816104" y="0" width="0.7550064490372509" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="459.84263120719834" y="0" width="0.15736879280164603" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="141.88208456816298" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="141.88208456816298" y="0" width="103.87360889062484" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="245.7556934587878" y="0" width="99.19841209139236" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="344.95410555018015" y="0" width="82.0368210045913" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="426.9909265547715" y="0" width="30.278470635497598" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="457.26939719026905" y="0" width="1.9632473117161726" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="459.23264450198525" y="0" width="0.6350000779696987" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="459.86764457995497" y="0" width="0.1323554200450442" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,7 +40,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>36.57%</div>
+                                <div>30.84%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,18 +51,18 @@
                                 Python
                             </div>
                             <small>
-                                <div>25.64%</div>
+                                <div>21.56%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3D6117" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                TeX
                             </div>
                             <small>
-                                <div>2.55%</div>
+                                <div>6.58%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -73,7 +73,7 @@
                                 Rust
                             </div>
                             <small>
-                                <div>0.16%</div>
+                                <div>0.14%</div>
                             </small>
                         </div>
                     </section>
@@ -86,18 +86,18 @@
                                 Vue
                             </div>
                             <small>
-                                <div>26.71%</div>
+                                <div>22.58%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3D6117" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TeX
+                                JavaScript
                             </div>
                             <small>
-                                <div>7.83%</div>
+                                <div>17.83%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -108,7 +108,7 @@
                                 PLpgSQL
                             </div>
                             <small>
-                                <div>0.5%</div>
+                                <div>0.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
